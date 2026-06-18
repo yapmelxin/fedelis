@@ -1,0 +1,157 @@
+{
+    "microsoft": {
+        "website": "https://www.microsoft.com/en-us/download",
+        "domain": "microsoft.com",
+        "score": 91
+    },
+    "google": {
+        "website": "https://www.google.com/chrome/",
+        "domain": "google.com",
+        "score": 91
+    },
+    "apple": {
+        "website": "https://support.apple.com/",
+        "domain": "apple.com",
+        "score": 99
+    },
+    "shopify": {
+        "website": "https://www.shopify.com/",
+        "domain": "shopify.com",
+        "score": 89
+    },
+    "tesla": {
+        "website": "https://www.tesla.com/",
+        "domain": "tesla.com",
+        "score": 89
+    },
+    "amazon": {
+        "website": "https://www.amazon.com/official/s?k=official",
+        "domain": "amazon.com",
+        "score": 91
+    },
+    "grab": {
+        "website": "https://www.grab.com/sg/",
+        "domain": "grab.com",
+        "score": 91
+    },
+    "airbnb": {
+        "website": "https://www.airbnb.com/",
+        "domain": "airbnb.com",
+        "score": 89
+    },
+    "salesforce": {
+        "website": "https://developer.salesforce.com/",
+        "domain": "salesforce.com",
+        "score": 89
+    },
+    "airasia": {
+        "website": "https://www.airasia.com/flights/",
+        "domain": "airasia.com",
+        "score": 106
+    },
+    "over malaysia": {
+        "website": "https://www.malaysia.gov.my/",
+        "domain": "malaysia.gov.my",
+        "score": 83
+    },
+    "uow malaysia": {
+        "website": "https://www.uow.edu.my/",
+        "domain": "uow.edu.my",
+        "score": 75
+    },
+    "abc logistics sdn bhd": {
+        "website": "https://abclogistics.ae/",
+        "domain": "abclogistics.ae",
+        "score": 108
+    },
+    "maju jaya trading sdn bhd": {
+        "website": "https://www.keemajujaya.com.my/",
+        "domain": "keemajujaya.com.my",
+        "score": 54
+    },
+    "global vision solutions sdn bhd": {
+        "website": "https://www.globalvision.co/",
+        "domain": "globalvision.co",
+        "score": 83
+    },
+    "nexus business consulting sdn bhd": {
+        "website": "https://www.my-corporatesolution.com/",
+        "domain": "my-corporatesolution.com",
+        "score": 37
+    },
+    "7-eleven malaysia sdn bhd": {
+        "website": "https://www.ipaddress.com/website/7eleven.com.my/",
+        "domain": "ipaddress.com",
+        "score": 41
+    },
+    "a & a plastic industries": {
+        "website": "http://www.plastic.com.my/Plastic_Consumer_Products/index.html",
+        "domain": "plastic.com.my",
+        "score": 58
+    },
+    "a & h meyer sdn bhd": {
+        "website": "https://www.behnmeyer.com/",
+        "domain": "behnmeyer.com",
+        "score": 64
+    },
+    "a a anthony securities sdn bhd": {
+        "website": "https://kewangan.malaysiadirektori.com/a-a-anthony-securities-sdn-bhd-ps17812u/",
+        "domain": "malaysiadirektori.com",
+        "score": 16
+    },
+    "a w faber-castell (m) sdn bhd": {
+        "website": "https://fabercastell.com/",
+        "domain": "fabercastell.com",
+        "score": 108
+    },
+    "a&a capital consortium sdn bhd": {
+        "website": "https://aandacapitalholdings.com/about.html",
+        "domain": "aandacapitalholdings.com",
+        "score": 21
+    },
+    "a&n padu sdn bhd": {
+        "website": "https://anpadu.com.my/",
+        "domain": "anpadu.com.my",
+        "score": 66
+    },
+    "a. hartrodt malaysia sdn bhd": {
+        "website": "https://www.hartrodt.com/contact/malaysia",
+        "domain": "hartrodt.com",
+        "score": 63
+    },
+    "a. menarini singapore pte ltd": {
+        "website": "https://www.menariniapac.com/",
+        "domain": "menariniapac.com",
+        "score": 26
+    },
+    "a.p.s. medical sdn bhd": {
+        "website": "http://apsmedical.com.my/",
+        "domain": "apsmedical.com.my",
+        "score": 66
+    },
+    "aaco technologies sdn bhd": {
+        "website": "https://aacotech.com/about.html",
+        "domain": "aacotech.com",
+        "score": 58
+    },
+    "aalborg portland (m) sdn bhd": {
+        "website": "https://aalborgportland.be/hintergrund/",
+        "domain": "aalborgportland.be",
+        "score": 100
+    },
+    "abb malaysia sdn bhd": {
+        "website": "https://new.abb.com/my/about/in-brief",
+        "domain": "abb.com",
+        "score": 53
+    },
+    "abbott laboratories malaysia sdn bhd": {
+        "website": "https://www.abbott.com/",
+        "domain": "abbott.com",
+        "score": 64
+    },
+    "abc ideal partners sdn bhd": {
+        "website": "https://www.abcidealpartners.com/",
+        "domain": "abcidealpartners.com",
+        "score": 127
+    }
+}

@@ -1,0 +1,234 @@
+{
+    "microsoft": {
+        "website": "https://www.microsoft.com",
+        "domain": "microsoft.com",
+        "score": 127,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Microsoft\" official website Malaysia"
+    },
+    "google": {
+        "website": "https://www.google.com",
+        "domain": "google.com",
+        "score": 137,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Google\" official website Malaysia"
+    },
+    "apple": {
+        "website": "https://support.apple.com",
+        "domain": "apple.com",
+        "score": 137,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Apple\" official website Malaysia"
+    },
+    "shopify": {
+        "website": "https://www.shopify.com",
+        "domain": "shopify.com",
+        "score": 127,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Shopify\" official website Malaysia"
+    },
+    "tesla": {
+        "website": "https://www.tesla.com",
+        "domain": "tesla.com",
+        "score": 137,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Tesla\" official website Malaysia"
+    },
+    "amazon": {
+        "website": "https://www.amazon.com",
+        "domain": "amazon.com",
+        "score": 127,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Amazon\" official website Malaysia"
+    },
+    "grab": {
+        "website": "https://www.grab.com",
+        "domain": "grab.com",
+        "score": 127,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Grab\" official website Malaysia"
+    },
+    "airbnb": {
+        "website": "https://www.airbnb.com.my",
+        "domain": "airbnb.com.my",
+        "score": 142,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Airbnb\" official website Malaysia"
+    },
+    "salesforce": {
+        "website": "https://www.salesforce.com",
+        "domain": "salesforce.com",
+        "score": 127,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Salesforce\" official website Malaysia"
+    },
+    "airasia": {
+        "website": "https://www.airasia.com",
+        "domain": "airasia.com",
+        "score": 149,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Airasia\" official website Malaysia"
+    },
+    "over malaysia": {
+        "website": "https://over.my",
+        "domain": "over.my",
+        "score": 77,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Over Malaysia\" official website Malaysia"
+    },
+    "uow malaysia": {
+        "website": "https://www.uow.edu.my",
+        "domain": "uow.edu.my",
+        "score": 123,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"UOW Malaysia\" official website Malaysia"
+    },
+    "abc logistics sdn bhd": {
+        "website": "https://assets-global.website-files.com",
+        "domain": "website-files.com",
+        "score": 18,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"ABC Logistics Sdn Bhd\" official website Malaysia"
+    },
+    "maju jaya trading sdn bhd": {
+        "website": "https://my373756-kee-maju-jaya-trading-sdn-bhd.contact.page",
+        "domain": "contact.page",
+        "score": 76,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Maju Jaya Trading Sdn Bhd\" official website Malaysia"
+    },
+    "global vision solutions sdn bhd": {
+        "website": "https://businessreport.ctoscredit.com.my",
+        "domain": "ctoscredit.com.my",
+        "score": 65,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"Global Vision Solutions Sdn Bhd\" official website Malaysia"
+    },
+    "7-eleven malaysia sdn bhd": {
+        "website": "https://www.7eleven.com.my",
+        "domain": "7eleven.com.my",
+        "score": 45,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"7-Eleven Malaysia Sdn Bhd\" official website Malaysia"
+    },
+    "a & a plastic industries": {
+        "website": "https://my265543-a-a-plastic-industries-sdn-bhd.contact.page",
+        "domain": "contact.page",
+        "score": 28,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A & A Plastic Industries\" official website Malaysia"
+    },
+    "a & h meyer sdn bhd": {
+        "website": "https://malaysia.ah-meyer.de",
+        "domain": "ah-meyer.de",
+        "score": 54,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A & H Meyer Sdn Bhd\" official website Malaysia"
+    },
+    "a a anthony securities sdn bhd": {
+        "website": "https://m.newpages.com.my",
+        "domain": "newpages.com.my",
+        "score": 57,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A A Anthony Securities Sdn Bhd\" official website Malaysia"
+    },
+    "a w faber-castell (m) sdn bhd": {
+        "website": "https://shop.faber-castell.com.my",
+        "domain": "faber-castell.com.my",
+        "score": 47,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A W Faber-Castell (M) Sdn Bhd\" official website Malaysia"
+    },
+    "a&a capital consortium sdn bhd": {
+        "website": "https://my530478-a-a-capital-consortium-sdn-bhd.contact.page",
+        "domain": "contact.page",
+        "score": 28,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A&A Capital Consortium Sdn Bhd\" official website Malaysia"
+    },
+    "a&n padu sdn bhd": {
+        "website": "https://aeroleads.com",
+        "domain": "aeroleads.com",
+        "score": 32,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A&N PADU SDN BHD\" official website Malaysia"
+    },
+    "a. hartrodt malaysia sdn bhd": {
+        "website": "https://www.hartrodt.com",
+        "domain": "hartrodt.com",
+        "score": 68,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A. Hartrodt Malaysia Sdn Bhd\" official website Malaysia"
+    },
+    "a. menarini singapore pte ltd": {
+        "website": "https://www.menarini.com",
+        "domain": "menarini.com",
+        "score": 58,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A. Menarini Singapore Pte Ltd\" official website Malaysia"
+    },
+    "a.p.s. medical sdn bhd": {
+        "website": "http://www.apsmedical.com.my",
+        "domain": "apsmedical.com.my",
+        "score": 73,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"A.P.S. Medical Sdn Bhd\" official website Malaysia"
+    },
+    "aaco technologies sdn bhd": {
+        "website": "https://www.aacotech.com",
+        "domain": "aacotech.com",
+        "score": 118,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"AACO TECHNOLOGIES SDN BHD\" official website Malaysia"
+    },
+    "abb malaysia sdn bhd": {
+        "website": "https://new.abb.com",
+        "domain": "abb.com",
+        "score": 80,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"ABB MALAYSIA SDN BHD\" official website Malaysia"
+    },
+    "abbott laboratories malaysia sdn bhd": {
+        "website": "https://www.abbottinvestor.com",
+        "domain": "abbottinvestor.com",
+        "score": 32,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"ABBOTT Laboratories Malaysia Sdn Bhd\" official website Malaysia"
+    },
+    "abc ideal partners sdn bhd": {
+        "website": "https://www.abcidealpartners.com",
+        "domain": "abcidealpartners.com",
+        "score": 167,
+        "search_provider": "Serper",
+        "result_type": "organic",
+        "query": "\"ABC Ideal Partners Sdn Bhd\" official website Malaysia"
+    }
+}
